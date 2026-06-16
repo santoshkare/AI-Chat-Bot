@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Friendly dog illustration</title>
+  <desc id="desc">A warm, cheerful dog sitting on grass under a soft sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9ed8ff"/>
+      <stop offset="1" stop-color="#f7fbff"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0.1" x2="0.9" y1="0.05" y2="1">
+      <stop offset="0" stop-color="#f2b45e"/>
+      <stop offset="0.62" stop-color="#d88735"/>
+      <stop offset="1" stop-color="#9d5c24"/>
+    </linearGradient>
+    <radialGradient id="muzzle" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#fff0d4"/>
+      <stop offset="1" stop-color="#e5b978"/>
+    </radialGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#3b2717" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="1015" cy="128" r="74" fill="#ffe88a"/>
+  <g fill="#ffffff" opacity="0.88">
+    <ellipse cx="190" cy="170" rx="88" ry="35"/>
+    <ellipse cx="255" cy="160" rx="66" ry="30"/>
+    <ellipse cx="825" cy="230" rx="95" ry="34"/>
+    <ellipse cx="905" cy="215" rx="72" ry="28"/>
+  </g>
+  <path d="M0 694c140-44 270-52 392-24 142 33 233 22 363-22 167-56 318-30 445 24v228H0z" fill="#63b96e"/>
+  <path d="M0 765c164-35 310-31 438 12 126 42 264 38 410-10 138-45 255-36 352 27v106H0z" fill="#399a55"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="603" cy="779" rx="260" ry="47" fill="#2d6f43" opacity="0.28"/>
+
+    <path d="M387 546c-72 77-73 184-17 240 42 42 117 33 144-22 38-77 6-185-47-225-27-21-55-17-80 7z" fill="url(#fur)"/>
+    <path d="M813 546c72 77 73 184 17 240-42 42-117 33-144-22-38-77-6-185 47-225 27-21 55-17 80 7z" fill="url(#fur)"/>
+
+    <ellipse cx="600" cy="565" rx="245" ry="245" fill="url(#fur)"/>
+    <path d="M412 426c-104-80-134-196-93-242 46-51 150 18 205 184z" fill="#a7652d"/>
+    <path d="M788 426c104-80 134-196 93-242-46-51-150 18-205 184z" fill="#a7652d"/>
+    <path d="M355 227c41 29 76 82 105 159l-72 39c-58-69-82-145-33-198z" fill="#7f471e" opacity="0.42"/>
+    <path d="M845 227c-41 29-76 82-105 159l72 39c58-69 82-145 33-198z" fill="#7f471e" opacity="0.42"/>
+
+    <circle cx="512" cy="512" r="30" fill="#2a1b14"/>
+    <circle cx="688" cy="512" r="30" fill="#2a1b14"/>
+    <circle cx="524" cy="501" r="9" fill="#ffffff"/>
+    <circle cx="700" cy="501" r="9" fill="#ffffff"/>
+
+    <ellipse cx="600" cy="619" rx="128" ry="92" fill="url(#muzzle)"/>
+    <path d="M559 585c18-24 64-24 82 0 10 13 4 31-15 40-15 7-37 7-52 0-19-9-25-27-15-40z" fill="#2b1b14"/>
+    <path d="M600 619c0 44-42 62-78 43" fill="none" stroke="#6e3b22" stroke-width="12" stroke-linecap="round"/>
+    <path d="M600 619c0 44 42 62 78 43" fill="none" stroke="#6e3b22" stroke-width="12" stroke-linecap="round"/>
+    <path d="M567 690c24 26 66 26 90 0" fill="none" stroke="#6e3b22" stroke-width="13" stroke-linecap="round"/>
+
+    <path d="M418 655c-27 31-34 86-13 116 24 34 83 26 99-13 20-48-39-138-86-103z" fill="#c87931"/>
+    <path d="M782 655c27 31 34 86 13 116-24 34-83 26-99-13-20-48 39-138 86-103z" fill="#c87931"/>
+    <ellipse cx="462" cy="758" rx="72" ry="40" fill="#f0b764"/>
+    <ellipse cx="738" cy="758" rx="72" ry="40" fill="#f0b764"/>
+
+    <path d="M356 610c-104 29-157-28-138-93 18-63 92-82 146-29" fill="none" stroke="#c87931" stroke-width="54" stroke-linecap="round"/>
+    <path d="M375 612c-79 7-128-28-124-77" fill="none" stroke="#f0b764" stroke-width="19" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <g fill="#246b3e" opacity="0.75">
+    <path d="M109 827c6-36 19-68 38-95 6 39 0 71-38 95z"/>
+    <path d="M997 833c-1-42 12-80 38-113 8 45-3 83-38 113z"/>
+    <path d="M88 790c-24-28-34-60-31-98 31 30 42 63 31 98z"/>
+    <path d="M1058 798c28-25 44-55 49-91-38 24-55 54-49 91z"/>
+  </g>
+</svg>
